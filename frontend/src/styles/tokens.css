@@ -1,0 +1,79 @@
+/* Tokens de design do Anhangá. Todas as cores vêm daqui; os temas só trocam estes valores. */
+:root,
+:root[data-theme="light"] {
+  --bg: #f3f2ea;
+  --surface: #ffffff;
+  --surface-2: #ebeee6;
+  --border: #cfd4c8;
+  --text: #17231d;
+  --text-muted: #46564d;
+  --link: #14633a;
+
+  --primary: #1f5d3a;          /* verde-floresta institucional */
+  --primary-strong: #174a2e;
+  --on-primary: #ffffff;
+  --primary-soft: #dcebe1;
+  --focus: #0b5fff;
+
+  --danger: #b3141a;           /* vermelho da logo: só para o que é crítico */
+  --danger-soft: #fbe3e3;
+  --amber: #8a5a00;
+  --amber-soft: #fbefcf;
+  --ok: #1d6b3f;
+  --ok-soft: #dcefe3;
+
+  --risk-baixo-fg: #1d5a37;      --risk-baixo-bg: #dcefe3;
+  --risk-moderado-fg: #6b5500;   --risk-moderado-bg: #f7eec0;
+  --risk-alto-fg: #8a3f00;       --risk-alto-bg: #fde5cf;
+  --risk-muito-alto-fg: #8f1111; --risk-muito-alto-bg: #fbdada;
+
+  --chart-primary: #1f6b43;
+  --chart-secondary: #b07a12;
+  --chart-grid: #d5d9cc;
+
+  --shadow: 0 1px 2px rgba(20, 35, 28, 0.08), 0 4px 14px rgba(20, 35, 28, 0.06);
+  --radius: 12px;
+  --sidebar-w: 248px;
+  --sidebar-bg: #153d27;
+  --sidebar-text: #e9f2ec;
+  --sidebar-muted: #b4cdbb;
+  --sidebar-active: #234f37;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0d1511;
+  --surface: #16211b;
+  --surface-2: #1d2b23;
+  --border: #33463a;
+  --text: #e9f0ea;
+  --text-muted: #aebdb3;
+  --link: #7fd2a0;
+
+  --primary: #6cc690;
+  --primary-strong: #8bd8a9;
+  --on-primary: #06140c;
+  --primary-soft: #1f3a2b;
+  --focus: #8ab4ff;
+
+  --danger: #ff6b6b;
+  --danger-soft: #3a1b1d;
+  --amber: #f0c04a;
+  --amber-soft: #3a3016;
+  --ok: #6cc690;
+  --ok-soft: #1c3727;
+
+  --risk-baixo-fg: #8fdaa9;      --risk-baixo-bg: #1c3727;
+  --risk-moderado-fg: #f2d760;   --risk-moderado-bg: #3a3314;
+  --risk-alto-fg: #ffb066;       --risk-alto-bg: #3d2610;
+  --risk-muito-alto-fg: #ff8f8f; --risk-muito-alto-bg: #421a1c;
+
+  --chart-primary: #6cc690;
+  --chart-secondary: #e0b04a;
+  --chart-grid: #2f4036;
+
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --sidebar-bg: #0a120e;
+  --sidebar-text: #e4efe7;
+  --sidebar-muted: #9fb5a7;
+  --sidebar-active: #17291f;
+}

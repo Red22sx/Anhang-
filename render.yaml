@@ -1,0 +1,48 @@
+# Blueprint do Render para o Anhangá (um único serviço: API + frontend compilado).
+# Uso: Render Dashboard > New > Blueprint > selecione o repositório.
+services:
+  - type: web
+    name: anhanga
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: bash render-build.sh
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips='*'
+    healthCheckPath: /api/v1/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: NODE_VERSION
+        value: 20.18.0
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: anhanga-db
+          property: connectionString
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_PASSWORD_HASH
+        sync: false          # você informa no painel (python -m app.cli hash-password)
+      - key: MONITORED_STATES
+        value: AMAZONAS
+      - key: SYNC_ENABLED
+        value: "true"
+      - key: SYNC_INTERVAL_MINUTES
+        value: "30"
+      - key: BACKFILL_DAYS
+        value: "14"
+      # Para a apresentação/teste sem depender do INPE: DEMO_MODE=true e DEMO_AUTOSEED=true
+      - key: DEMO_MODE
+        value: "false"
+      - key: DEMO_AUTOSEED
+        value: "false"
+
+databases:
+  - name: anhanga-db
+    plan: free
+    databaseName: anhanga
+    region: oregon
