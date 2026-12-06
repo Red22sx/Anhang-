@@ -23,7 +23,7 @@ O **Anhangá** (nome do espírito protetor da floresta na tradição indígena) 
 
 A ideia que guia o projeto: o alerta de satélite aponta uma *área*, não um fogo confirmado. O Anhangá organiza esse alerta para quem precisa decidir onde olhar primeiro. Uma etapa futura, **ainda não existente**, prevê confirmar o foco no local com drone térmico antes de enviar uma brigada.
 
-Projeto acadêmico do Bacharelado em Inteligência Artificial da **Universidade do Estado do Amazonas (UEA)**, na disciplina de Transformação Digital, e do Desafio Saul Benchimol 2026.
+Projeto acadêmico do Bacharelado em Inteligência Artificial da **Universidade do Estado do Amazonas (UEA)**, na disciplina de Transformação Digital.
 
 > ⚠️ **Foco de calor detectado por satélite não equivale a incêndio confirmado**, e a ausência de foco não prova ausência de fogo. A classificação de risco é um indicador de prioridade de atenção, não uma previsão.
 
