@@ -200,9 +200,6 @@ Detalhes em [`docs/PLANO_DE_TESTES.md`](docs/PLANO_DE_TESTES.md). Testes automat
 
 [`ARQUITETURA`](docs/ARQUITETURA.md) · [`FONTES_DE_DADOS`](docs/FONTES_DE_DADOS.md) · [`METODOLOGIA_RISCO`](docs/METODOLOGIA_RISCO.md) · [`ESTRATEGIA_SINCRONIZACAO`](docs/ESTRATEGIA_SINCRONIZACAO.md) · [`SEGURANCA`](docs/SEGURANCA.md) · [`PLANO_DE_TESTES`](docs/PLANO_DE_TESTES.md)
 
-## Equipe
-
-Eduardo, Fernanda, Ramayana, Rayan e Samuel, estudantes de Inteligência Artificial da UEA.
 
 ## Licença
 
